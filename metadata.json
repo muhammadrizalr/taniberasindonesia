@@ -1,0 +1,6 @@
+{
+  "name": "TaniBeras.com",
+  "description": "Platform bisnis pertanian modern dan penyediaan beras berkualitas langsung dari petani pilihan ke meja keluarga Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
